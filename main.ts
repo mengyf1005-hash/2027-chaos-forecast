@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `In 2027, oat milk hits $19 a carton, and my neighbour trades his parking space for eggs and calls it a diversified portfolio.`;
+  `In 2027, oat milk hits $19 a carton, and my neighbour barters his parking spot for eggs and calls it a diversified portfolio.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
